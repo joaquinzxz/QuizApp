@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805672653875",
+    "project_id": "tarea-de-joaco",
+    "storage_bucket": "tarea-de-joaco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805672653875:android:be378844e7bc94bc1dbf46",
+        "android_client_info": {
+          "package_name": "com.example.quizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkpx9Bo7D01zPRsjek6b0m9Vtp-BXI4xs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
