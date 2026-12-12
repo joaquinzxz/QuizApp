@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText android:id="@+id/etNombre"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Nombre" />
+    <EditText android:id="@+id/etCorreo"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Correo" android:inputType="textEmailAddress" />
+    <EditText android:id="@+id/etClave"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Clave" android:inputType="textPassword" />
+    <EditText android:id="@+id/etClave2"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Repite la clave" android:inputType="textPassword" />
+
+    <RadioGroup android:id="@+id/rgTipo"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <RadioButton android:id="@+id/rbEstudiante"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Estudiante" android:checked="true" />
+        <RadioButton android:id="@+id/rbDocente"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Docente" />
+    </RadioGroup>
+
+    <CheckBox android:id="@+id/cbTerminos"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Acepto los términos" />
+
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Registrarme" android:onClick="registrar" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="¿Ya tienes cuenta? Ingresa" android:padding="16dp"
+        android:onClick="irLogin" />
+</LinearLayout>

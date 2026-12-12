@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <Spinner android:id="@+id/spOpcion"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:entries="@array/opciones_busqueda" />
+    <EditText android:id="@+id/etBuscar"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Buscar apunte" />
+    <Button
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Buscar" android:onClick="buscar" />
+    <Button
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Volver" android:onClick="volver" />
+</LinearLayout>

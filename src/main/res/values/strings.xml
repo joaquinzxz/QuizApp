@@ -1,3 +1,5 @@
-<resources>
-    <string name="app_name">QuizApp</string>
+<resources><string-array name="opciones_busqueda">
+    <item>Por ramo</item>
+    <item>Por título</item>
+</string-array>
 </resources>
