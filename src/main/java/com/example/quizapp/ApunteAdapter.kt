@@ -5,7 +5,10 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.TextView
+import android.widget.Toast
 import androidx.recyclerview.widget.RecyclerView
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 
 class ApunteAdapter(
     private val lista: List<Apunte>,
@@ -36,6 +39,15 @@ class ApunteAdapter(
         holder.btnRepasar.setOnClickListener {
             apunte.vecesRepasado++
             notifyItemChanged(holder.bindingAdapterPosition)
+
+            val uid = FirebaseAuth.getInstance().currentUser!!.uid
+            FirebaseFirestore.getInstance()
+                .collection("usuarios").document(uid)
+                .collection("apuntes").document(apunte.id)
+                .update("vecesRepasado", apunte.vecesRepasado)
+                .addOnFailureListener {
+                    Toast.makeText(holder.itemView.context, "No se pudo guardar el cambio", Toast.LENGTH_SHORT).show()
+                }
         }
 
         holder.itemView.setOnClickListener {

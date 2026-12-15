@@ -1,5 +1,6 @@
-<resources><string-array name="opciones_busqueda">
-    <item>Por ramo</item>
-    <item>Por título</item>
-</string-array>
+<resources>
+    <string-array name="opciones_busqueda">
+        <item>Por ramo</item>
+        <item>Por título</item>
+    </string-array>
 </resources>

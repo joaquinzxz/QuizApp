@@ -16,5 +16,8 @@
         android:text="Buscar" android:onClick="buscar" />
     <Button
         android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Nuevo apunte" android:onClick="irNuevo" />
+    <Button
+        android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="Volver" android:onClick="volver" />
 </LinearLayout>

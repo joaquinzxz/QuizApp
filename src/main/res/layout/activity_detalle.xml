@@ -16,5 +16,8 @@
         android:textSize="18sp" />
     <Button
         android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Eliminar" android:onClick="eliminar" />
+    <Button
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:text="Volver" android:onClick="volver" />
 </LinearLayout>
